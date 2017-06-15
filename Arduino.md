@@ -6,8 +6,8 @@ Install the CH340 driver from [here](http://kig.re/2014/12/31/how-to-use-arduino
 
 
 To connect to the LED strip:
-Red - 5V
-Black - GND
-Green - D6
+* Red - 5V
+* Black - GND
+* Green - D6
 
 Upload the code to the Arduino from [here](https://github.com/foxy1982/glowing-octo-fiesta/blob/master/spikes/simpleTest.ino)
